@@ -1,0 +1,556 @@
+[00:10]->[00:11]
+Thank you.
+
+[00:42]->[00:57] Erick
+Great.
+Hello.
+It's wonderful meeting you.
+
+Could you very quickly just state like your, you know, your role in the class, like the kind of class you teach?
+Yes.
+
+[00:59]->[01:03] English Teacher
+So I teach a ninth grade English class.
+And I am, yeah, I've been a ninth grade English teacher.
+I have been doing it for over a decade.
+
+[01:03]->[01:23] Erick
+That's great to hear.
+Hard pivot to immediately very direct question.
+Could you kind of briefly explain how you observe students that utilize AI?
+
+And when I say AI, I mean, I'm going to be very specific, like Conmigo or Gemini or ChatGPT,
+those type of large language models.
+Yes.
+
+[01:24]->[01:55] English Teacher
+So I would say initially in the first year or so that it became, I guess, available or students were starting to use it,
+Generally, the way I saw it was students were using it, quite frankly, to cheat.
+Not that they always...
+
+To be fair, I do teach...
+I teach ninth grade, and students...
+I didn't often actually see it as students knowingly...
+
+[01:57]->[02:29] English Teacher
+Knowing that they were cheating.
+Students would often just kind of say, this is a thing that is here, and I'm going to put it in there, and then...
+Put something in my own words that I saw.
+And like, so they were oftentimes when they would be like, you know, quote, quote, caught or, you know, I would have a conversation.
+
+I would notice they were often, it felt like surprised.
+I will say though, talking to my colleagues who teach older students, you know, the students when they 10th, 11th, 12th grade,
+those students tended to much more know what they were doing.
+
+[02:29]->[03:02] English Teacher
+And when, if they were caught, they would just kind of be like, yes, I was caught.
+Oops or yeah i did okay i'll take i'll take the take the consequence or whatever it was but i think at the level
+that i teach at least in that in the last couple years or so it still felt like they weren't really sure how to use
+
+those things at all or appropriately or they would turn to it when they were struggling like oh this is a hard thing i
+have to write right now let me put it into let me put the question into the thing and then
+Look at it and then rewrite it in fact i would see students early in the year doing it literally in front of me
+
+[03:02]->[03:14] English Teacher
+um like they'd be like oh i was just doing it they would like be confused that it was a problem or that it
+was an issue yeah it's very interesting actually that's i wouldn't expect it to be fully candid with the kind of breaking away from being
+
+[03:14]->[03:45] Erick
+unbiased but um actually i kind of following this line then you mentioned how like students would be kind of
+Unknowingly doing this right like maybe because it's a new thing but do you think this behavior has changed at all and i'm to be
+very specific especially when this school you are part of uh has been doing a much more ai push at least among staff and students
+like do you think this behavior has been changed is it modeling and something you think is favorable
+
+[03:47]->[04:26] English Teacher
+I think the push towards AI usage has definitely, with this school, has been on the staff end.
+Like, staff, here are resources for you to use.
+Here's what can make your life easier.
+Here's, you know, different things.
+On the student-facing end, there's been very few.
+
+Like, sure, there's–in fact, I can't really think of too many things apart from things that are explicitly meant to make the teacher's
+life or just whoever the instructor's life–
+Easier or to just give them more access to more resources and tools um yeah student wise the conversation here has been we should
+
+[04:26]->[04:56] English Teacher
+be preparing students to like live in a ai world um we should be educating them that's like it's kind of been like a a a goal
+sort of or maybe like a
+Kind of a thing that, like, we are going to need to do this.
+
+But in terms of fleshing out and what that looks like, I don't think we have–from the top down,
+there has not quite been clear guidelines.
+There's been guidelines, actually.
+
+[04:56]->[05:24] English Teacher
+Let me correct myself.
+There have been guidelines, but they're not very much teaching as much as they are, like, okay, basically tell students–
+This is what inappropriate use of AI is.
+
+And if your teacher allows you or has tools to do that, you
+need to do it under their guidelines or through their through the structure that they're giving you.
+I will say I don't know of any teachers that are really doing that or have effectively done that, including myself, I would say.
+
+[05:25]->[05:45] Erick
+Yeah, it's very.
+Thank you.
+And again, following this line even slightly further, I see that you answered that you're, again, this is kind of apparent as well,
+that you're very much opposed to the kind of student facing use of AI.
+Could you expand on why and what really is like the core issue here?
+
+[05:47]->[06:18] English Teacher
+Yeah, absolutely.
+So just to add even more context to that, this year in the spring semester, so about January,
+I made a full pivot in my class from using one-to-one technology like Chromebooks.
+We've gone full paper and pen.
+We literally do rarely use computers in my class.
+
+Wow.
+Primarily, and yeah, and any student who was here before said,
+Knows that's very much the opposite of what once was.
+And I will also just add for more context that I
+
+[06:20]->[06:52] English Teacher
+Currently our English department, our whole department pretty much has made that same pivot and other teachers and other departments have as well within
+the last year or so.
+The main thing is that I was, a lot of people were finding themselves, myself included, like having to figure out like, is this,
+is this a student's voice or is this something that they found somewhere?
+
+Right.
+And there are like some tools available sort of to be able to like try to figure out if something was,
+Is in the student's own words or if it was just like taken from somewhere, copy to paste and rewritten.
+
+[06:52]->[07:10] English Teacher
+But ultimately I started to feel like when I'm grading, I'm playing detective more than I am actually assessing student understanding.
+Right.
+And the things that kind of market themselves as, you know, AI, what do they call them?
+Like trackers or AI?
+Yes, AI detectors.
+
+[07:10]->[07:15] Erick
+Detectors, thank you.
+I did not find those to be accurate at all.
+It seems like they were being outpaced by what AI is able to do.
+
+[07:25]->[07:59] English Teacher
+And so I just said, you know what, hard pivot.
+We're just going to go straight to paper and pen.
+And it also just aligned with just in general ways I want to give feedback in my class,
+ways I want to grade in my class more like live and in person and just having a clunky Chromebook or computer around versus
+looking at a student's paper, annotating it.
+
+It just feels so much more natural.
+So that's a very big–when I'm talking reset, I'm talking the last six months, hard pivot.
+So, I mean, it's like teaching how I taught when I first started, you know, more than–
+You know, almost 15 years ago, you know, where, you know, computers were still, there was a computer lab.
+
+[07:59]->[08:30] English Teacher
+So there were computers available, but it wasn't a one-on-one thing.
+It would be used to help that.
+So all that to say,
+I think that my–I don't–I use AI sometimes to help make my job easier.
+I do.
+
+I use it for lots of things.
+And if you–I can–I'm happy to give you examples if you'd like.
+But what I'm thinking about students, I'm like there's nothing that–
+Students are using technology for that is actually necessarily helpful because I think when they're writing on pen and paper,
+
+[08:30]->[08:56] English Teacher
+and I guess with AI, when they're writing on paper, I'm able to actually see what their brain is actually able to do.
+There's no spell checkers that are revising things.
+There's no You know, Grammarly or just like a lot of those things that become incorporated into like, you know, Google,
+the Google suite and all of that.
+Like it just, it was just kind of correcting everything for them.
+
+And I was like, that's great.
+I'm getting a great product.
+No idea if the student actually knows that or not.
+
+[08:57]->[08:59] Erick
+It just was like producing it kind of automatically.
+
+[08:59]->[09:30] English Teacher
+So now I'm actually seeing their thinking.
+And when I give them feedback, they are physically, you know, crossing out, erasing.
+And I think that's,
+From what I'm seeing, and this is still to be determined because it's been literally a semester of this,
+but I really am seeing student learning much more effective.
+
+And this is not necessarily AI specific.
+This is just overall technology specific.
+But students, I think, are much less likely to get lost or distracted when they have...
+When they have something physical in front of them.
+
+[09:30]->[10:00] English Teacher
+I think the computer, a screen can act as kind of just like a void, even if you're able to block things.
+And it's not even, I'm not even talking about, you know, playing video games or watching videos.
+I'm not even talking about that.
+
+I think just the concept of I'm putting my thoughts into this abstract space
+Document that then is saved in some folder and it's saved in some file and link it just feels very abstract and having things
+like written in front of them like i've seen students who historically in my class would have struggled a lot with turning in work
+
+[10:00]->[10:10] English Teacher
+for example all of a sudden they're keeping up with it because the paper is in front of them and it's i can watch
+them and i can say hey do one more line it just feels more real and more tangible yeah
+
+[10:11]->[10:47] Erick
+Thank you.
+You actually did answer a few of my follow-up questions very verbose answers.
+I actually really appreciate it a lot.
+My final kind of answer in this tract of kind of student-facing, kind of building on what you're talking about,
+have you noticed any kind of additional issues with this kind of hard pivot?
+
+Because what it seems to be is that you're making this pivot due to AI,
+but kind of the boons or the successes you're seeing is
+Largely because, or not just because the absence of AI,
+but some part absent of like a Chromebook or keeping it on the all technology.
+
+[10:48]->[11:05] Erick
+But, yeah, as this pivot, to really wrap up my question, I'm so sorry.
+I'm going to try to really get this.
+To really wrap up my question, have you had to make hard adjustments or difficulties making this transfer?
+Like anything you may have had to sacrifice or adjust?
+
+[11:08]->[11:40] English Teacher
+Um, I think organizationally as a teacher, like, uh, computers are very convenient.
+Um, and again, I know that's not specific, right.
+But like, um, having everything in one place and it's just easy to kind of transfer.
+Now I'm going back to stacks of paper that I'm like sorting through and it requires a different level of organization,
+a muscle that I have not worked out since I was a very early teacher.
+
+Um, so it's been kind of interesting and kind of fun.
+I have, you know, folder, uh,
+File filing folders again with everything kind of organized in there and you know you know things that i haven't done in a long
+
+[11:40]->[12:11] English Teacher
+time and um but i i think also the um so on that end i think that's the biggest thing is it's less um
+neat looking i guess i guess it's more it's less looking so i think that's been uh i guess a sacrifice but honestly i'm
+So far, I'm pretty sold on this pivot, honestly.
+And I think the piece of AI specifically, I actually don't even let students, at this point,
+I'm not really letting students take work home.
+
+[12:11]->[12:39] English Teacher
+That requires longer writing because I'm like, if you take this paper home.
+You're going to open up your thing.
+And again, most students are not.
+And I, you know, but I'm like, I just know the papers.
+I mean, you're going to bring me a really nice product back that I don't know if it was actually your brain or you're
+
+thinking that that did.
+So I just they have to give it to me at the end of class.
+I give it back to them.
+
+And then we work on it in class.
+Then I collect it again.
+So I know that what I'm seeing is actually what they understand.
+
+[12:40]->[12:57] Erick
+Thank you so much.
+Now we're going to do a moral heart to you, actually, about like you and another staff.
+And I wanted to kind of expand on one of your answers.
+You're more in favor of yourself and other staff using AI.
+And I kind of wanted to ask you, just can you go into more detail why?
+
+[12:59]->[13:36] English Teacher
+Yeah.
+So I use AI to do things that I know I'm able to do, but that just take a really long time.
+Let me give you some examples.
+So I teach English.
+So I need to make a worksheet where students are practicing comma rules, let's say, right?
+
+Or I need to have, you know, students need a worksheet.
+Okay.
+So I could try to find one that's already made online.
+Sometimes they're better than others and it's not tailored exactly to my students.
+
+I could also make one.
+And back in previously, I would literally make one.
+And what I would do is I would sit there and I would think of sentences to write that I would erase a comma
+
+[13:36]->[14:02] English Teacher
+out of or I would try to pull them from somewhere.
+And so I was doing something that would take me a really long time that was not hard to do.
+I could do it.
+But I was like, I'm just going to–now I easily pull up, you know, ChatGPT or whatever, and I say,
+write–give me 20 sentences that use this comma, and then it gives them to me.
+
+Copy and paste them.
+I take out the comma, print it out to students, be like, add the comma where it goes.
+What would have taken me 45 minutes to do now takes five minutes.
+
+[14:02]->[14:02] Erick
+But I–
+
+[14:03]->[14:29] English Teacher
+It's something I know how to do and I've done it before.
+It just saves a ton of time in that regard.
+And I think that's the difference between me understanding, like as a, as a person I'm doing,
+it's helping me do something that I have the skills to be able to do.
+
+And why I think that what I understand for other student end is like,
+We need to have students learn how to do this thing, right?
+More candidly, we also have used it for, I've used it for letters of rec, not like super important letters of rec, like,
+
+[14:29]->[14:33] Erick
+you know, but if it's a student that just needs one for a little summer program or something,
+
+[14:33]->[15:01] English Teacher
+I'll like kind of use it as a foundation.
+Again, I've written.
+Hundreds of letters of rec at this point i know how to do it um but it just saves me time to be able
+
+to like do something else right i have the skills and and the concepts to be able to do it so i i try
+to be like limited i try not to rely on it too much but i do use it to just save time for tasks
+that i've done before i know how to do and i just let it kind of save me some time thank you very very
+
+[15:01]->[15:25] Erick
+concise answer And I actually kind of want to dig at one of your talking points about this idea that you trust yourself and that you
+feel like you already kind of know what you're doing with it.
+Do you have any type of feeling towards maybe more junior teachers?
+
+Because you're pretty veteran, right?
+But let's say first few years of teaching, does your opinion shift or–yeah,
+does your opinion shift at all with kind of this AI usage?
+
+[15:27]->[16:04] English Teacher
+Yeah, that's a really good question.
+I haven't thought about that fully, but I think–
+Just what comes to mind initially is I think it could be a really good tool for younger teachers to use for student-facing things,
+I think.
+Or even like...
+
+What I've done before is I've used it...
+I've said, here's a prompt, an essay prompt, right?
+And I want to rewrite it in a way where it can be scaffolded to be a little more rigorous or less rigorous.
+
+[16:04]->[16:37] English Teacher
+Yes.
+And I could see that being helpful and not necessarily taking away from a younger teacher's skill set.
+I think there's a line.
+I think having it create an entire...
+You know, full unit.
+
+I mean, I know teachers that do it and honestly it's, it's helpful, but yes.
+Yeah.
+Yeah.
+I have mixed, I think I have mixed feelings about it.
+
+I have mixed feelings about it.
+I think there is something to, um,
+Digging through and really getting into and understand...
+
+[16:39]->[17:12] English Teacher
+The word embody is coming to mind.
+That's not the correct word, but I guess really getting what you're doing ingrained in you and it comes from you.
+And I think there's something that builds an authenticity to that.
+Because I think about teachers who...
+It's not AI in the same way, but teachers who use like what's called scripted curriculum.
+
+Right.
+So they're given by their district or they just choose to use.
+Here is the curriculum for your class.
+
+Just follow it.
+Just teach it.
+And I think teachers tend to not have as much success with that because they're often not invested in it as much.
+
+[17:13]->[17:40] English Teacher
+It's not doesn't come from them.
+It.
+You know, it just kind of shows.
+And I do think that teachers should have, when possible, a hand and really their own heart should come through in what they're teaching,
+their own strategies, their own methods.
+
+So all that to say, I have mixed feelings about younger teachers.
+I don't think they should never.
+I just wonder what skills they're not learning if they rely too heavily on that.
+
+[17:40]->[18:06] Erick
+Right.
+Thank you.
+And kind of in this area of, like, what's about usage and kind of what's maybe appropriate.
+I'm saying appropriate, but that's maybe not the best word in this case.
+But you specifically actually mentioned how you do not use it at all for preparing any homework assignments or tests.
+
+I kind of want to expand on why.
+Why specifically do you think that's important to you?
+And would you advise this kind of behavior for other teaching staff?
+
+[18:07]->[18:15] English Teacher
+Yeah, I have...
+You're saying would I advise other teachers to have their students not use it?
+
+[18:15]->[18:26] Erick
+Oh, sorry.
+Let me clarify it.
+For teachers to not use AI to help create any type of homework or assessments.
+So creation of the actual homework or assessments, teacher's side.
+
+[18:27]->[18:34] English Teacher
+Got it, teacher's side.
+I don't know that I would feel confident telling teachers to not.
+
+[18:35]->[18:35]
+Mm-hmm.
+
+[18:36]->[19:10] English Teacher
+Use it i don't think i would i think i would say interesting tell me more because i think i would want to see
+what they're doing because it does feel relatively new um and there are people that use it quite a bit and i don't necessarily
+think that it's negative i don't know that it has a negative thing i just don't know what i would do differently yeah i
+
+i think i would i wouldn't think i would feel comfortable telling someone
+To not, unless it was clear that, like, there was a disconnect in their class.
+And if I found out they were using AI, I'd be like, well, like, to create everything, let's say, right?
+
+[19:11]->[19:43] English Teacher
+And what I mean create, I'm not talking about resources.
+I'm talking about, like, is it coming up with your unit plans?
+Is it coming up with your essential question, your themes, the things that kind of make a–
+A classroom have a little bit more heart, a little bit more of like a teacher's personality,
+
+a little bit more of a teacher's hand in it, like a teacher's, I guess you could say fingerprint in what's happening.
+If there was a disconnect there, I'd be like, well, I mean, it's,
+you're not really using your perspective or your thoughts or your ideas.
+
+[19:43]->[20:15] English Teacher
+You're using something a little bit more automated, right?
+So I wonder where you could kind of put your own
+Like hand in this so that it's more authentic to who you are, because I think students ultimately do pick up on that, right?
+Students do pick up most, especially all students, but especially younger students,
+
+when you're dealing with students who are maybe less invested in school or struggle more in school at the level that we teach at, they
+need to be invested in the person who's in front of them, not just the grade content itself.
+And I think that needs to come through with people who are in our position, right?
+
+[20:16]->[20:30] English Teacher
+Whereas maybe like at the college level,
+Y'all are going to stay in the class pretty much no matter what, because you want the grade and the degree,
+you don't have to be there.
+
+Right.
+But, you know, but even then what, you know, students still drop out when students still, so I would,
+I would challenge people to think about that either way.
+
+[20:31]->[20:50] Erick
+And I kind of wanted to dig in.
+Thank you again.
+And I kind of want to dig a little bit further in which one thing I found kind of interesting is this kind of a pro
+usage for maybe some examples, but again, this exempt from homework and assignments are entirely okay.
+Could you kind of clarify what makes this exemption important to you specifically?
+
+[20:52]->[21:00] English Teacher
+Exemption of, just to clarify, exemption of students using it or again, like me as an instructor?
+
+[21:00]->[21:01] Erick
+You as an instructor.
+
+[21:03]->[21:07] English Teacher
+What makes it important for me to have the exception of like using it for certain things?
+
+[21:08]->[21:22] Erick
+To kind of rephrase the question, so you do use it for helping generate examples,
+but you do not use it for homework creation or any assignment creation, right?
+I just wanted to kind of see why exactly.
+
+[21:23]->[21:54] English Teacher
+Yeah, well, maybe I don't think I was clear on that.
+I do use it for, I do use it for homework creation for things like, so when I say I'm looking for examples,
+I'm using that, those examples of what students are working with to edit, for example, right?
+Like, you know, chat GPT, give me a,
+Three paragraph text and in this make sure it includes this many sentences that use this kind of giving it prompts to give me
+
+[21:55]->[22:26] English Teacher
+something that students would then go back and edit and revise
+That's pretty much it does become student-based and does become an assignment, essentially.
+But it's rare.
+And most of the time, I'm like, make me a worksheet on this thing completely.
+I've tried that before.
+
+And I don't tend to maybe I'm just not very good at like the prompts.
+I feel like sometimes I'm rephrasing the prompt so many times that I'm like, I could have just done this.
+I'm going to just do it and then pull specifics from it.
+Thank you.
+
+[22:27]->[22:36] English Teacher
+I do use it sometimes for student-facing things, but it's rare that I'm just going to be like, make it great print.
+I tend to just pull from it.
+
+[22:37]->[23:09] Erick
+I want to respect your time, so I think I'll try to cap it off with one last question.
+This is a more very broad.
+I'll keep it very specific to within your school and your system of schools.
+I'm not sure the best way to say that agnostically or anonymously.
+Your school system, let's call it that.
+
+What would be one way you would change this kind of AI initiative, both on student and staff facing?
+Why do you think there's something that they've mishandled?
+What would you change specifically if you could?
+
+[23:11]->[23:46] English Teacher
+I think I'm a little bit apprehensive, probably too strong of a word.
+I'm curious about the direction that they want to go.
+I do say they because I feel like there's some people who are really about the AI push and other people are on the complete
+opposite.
+
+I'm more on the opposite end, but not quite fully on the extreme, you know, in terms of student facing.
+But I think...
+Because the narrative is students are going to be encountering an AI world and we need to prepare them for that.
+
+[23:46]->[24:13] English Teacher
+And I don't disagree with that, of course.
+I agree with that.
+However, one of the things about AI is that it's a fairly intuitive thing.
+
+That requires some specific tool.
+So I think back to my very early, um, like I'm talking elementary school education when I was in school many decades ago.
+Um, and, uh, like technology was almost taught as a, no, not almost, it was literally taught as a class.
+
+[24:13]->[24:20] Erick
+You would take a computer class or a, even something as technical as a keyboarding class.
+
+[24:20]->[24:56] English Teacher
+Right.
+So you learn the skills kind of in isolation.
+Um, And then as time has gone on, it's gone from an isolated skill to like we're just using this all the time.
+And I wonder if the approach that's appropriate for something like AI where it limits students from being able to like use it in ways
+that's not helpful for their development of their critical thinking skills and their learning.
+
+Like more like mechanical skills, I guess.
+No, hands on, but they're just, they're skills.
+They're academic skills in general.
+I wonder if the approach that's appropriate would be like you are taking a class now on how to use AI properly and you're
+
+[24:56]->[25:29] English Teacher
+learning how to like.
+Enter prompts and how to i mean i don't know all the technicalities but the how to use it in a way that's effective
+right but it's taught in like almost isolation and they can there can be projects that are created where they're using it to do
+
+really cool things that ai can do but it's not at the expense of their other skills that they're learning in their other classes
+or core classes where the the critical thinking skills are really important for them to be able to develop because at the
+We know that in K-12 education, it's not always about teaching.
+
+[25:30]->[26:02] English Teacher
+It's not about what you're learning.
+It's how to learn.
+It's not about the reading you're doing.
+It's how to read.
+It's not about the math formula.
+
+It's how to solve things through the lens of a formula.
+It's like you're not expected to always remember the–
+The Pythagorean theorem or the, you know, the poem that you read or whatever, but you do learn how to think.
+You open up the neuron pathways that teach you critical thinking that you can apply in real life later.
+So I think that's, to me, a more balanced approach that I would hope we land on because this, like, idea of, like,
+
+[26:02]->[26:15] English Teacher
+students are going to have access to it anyway, so we just got to get them ready.
+I'm like, yeah, yeah.
+How can we do that responsibly where we're not sacrificing their actual development, their academic and really just cognitive development overall?
+
+[26:16]->[26:21] Erick
+Thank you so much.
+That will conclude the recording.
+Thank you again for your time.
+Stop recording.
+
