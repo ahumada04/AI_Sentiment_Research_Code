@@ -1,0 +1,48 @@
+{
+    "all": 1,
+    "econ_disadvantage": {
+        "no": 31,
+        "yes": 111
+    },
+    "english": {
+        "ifep_eo": 6,
+        "ifep": 7,
+        "rfep": 8,
+        "esl_12_less": 120,
+        "esl_12_more": 142,
+        "el": 160,
+        "eo": 180,
+        "ever_el": 170,
+        "tbd": 190
+    },
+    "race": {
+        "black": 74,
+        "native": 75,
+        "asian": 76,
+        "filipino": 77,
+        "hispanic": 78,
+        "pacific_islander": 79,
+        "white": 80,
+        "mixed": 144
+    },
+    "gender": {
+        "m": 3,
+        "f": 4
+    },
+    "migrant": {
+        "yes": 28,
+        "no" : 29
+    }, 
+    "parent_edu": {
+        "not_hs": 90,
+        "yes_hs": 91,
+        "some_col": 92,
+        "col": 93,
+        "grad_col": 94,
+        "NA": 121  
+    },
+    "homeless" : {
+        "yes": 52,
+        "no": 53
+    }
+}

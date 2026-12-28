@@ -1,0 +1,19 @@
+{
+    "age": {
+        "25 - 34": 6,
+        "35 - 44": 7,
+        "18 - 24": 3,
+        "55 - 64": 2
+    },
+    "race": {
+        "White": 7,
+        "Hispanic": 6,
+        "Black": 1,
+        "Asian": 3,
+        "Black, Hispanic, Asian": 1
+    },
+    "gender": {
+        "Female": 10,
+        "Male": 8
+    }
+}
